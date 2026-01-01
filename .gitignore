@@ -1,0 +1,4 @@
+# dependencies
+# i am not going to commit this these files not to be committed
+node_modules
+.env
